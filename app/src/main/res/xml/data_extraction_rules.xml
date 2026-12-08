@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Merchant credentials are stored in SharedPreferences; never back them up. -->
+        <exclude domain="sharedpref" path="merchant_data.xml"/>
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="merchant_data.xml"/>
+    </device-transfer>
+</data-extraction-rules>
